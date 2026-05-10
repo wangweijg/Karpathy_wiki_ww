@@ -1,0 +1,18 @@
+{
+  "dateFormat": "yyyy-MM-dd'T'HH:mm",
+  "enableCreateTime": true,
+  "headerUpdated": "updated",
+  "headerCreated": "created",
+  "minMinutesBetweenSaves": 1,
+  "ignoreGlobalFolder": [],
+  "ignoreCreatedFolder": [
+    "Templater"
+  ],
+  "enableExperimentalHash": false,
+  "fileHashMap": {
+    "Templater/自动时间戳模板.md": "2c32dc26f62c9d3a0bbe0b9a8ec35662c6398bf2b9ae7a14ad57abf7813b6f11",
+    "provisional_document/自动时间戳模板.md": "b9c310ba9bbde743cd1b8e5afe21af7c2e1a5c76cdaf239a24c2fcdf6397e3df",
+    "README.md": "2eea5a73f4f556c295713cb87ec318889d59f8d8c3c930bb6df897c933b32829",
+    "RULES.md": "916d7c47b32ea522ef85314e96a7e179767580852a45b792a0fa1ac8b474d1dc"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "styles": {},
+  "presets": {
+    "1": {
+      "backgroundColor": "#f70202",
+      "isBold": true,
+      "isItalic": false
+    }
+  },
+  "presetOrder": [
+    "1"
+  ]
+}

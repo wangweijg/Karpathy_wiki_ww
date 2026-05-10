@@ -1,0 +1,9 @@
+{
+  "userIgnoreFilters": [
+    "copilot/"
+  ],
+  "promptDelete": false,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./附件",
+  "alwaysUpdateLinks": true
+}

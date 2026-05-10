@@ -1,0 +1,334 @@
+{
+  "main": {
+    "id": "3b8ef81ccc74e60c",
+    "type": "split",
+    "children": [
+      {
+        "id": "690f0ca10ffaae09",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f7f30a2e70baeafb",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b8856793b5186359",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca627af41c0a2f9a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bd918651a824aa45",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "0036c9d86f6a400f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#自动生成：创建时间、修改时间",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "62bf0b1692437040",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 351.5
+  },
+  "right": {
+    "id": "9ddb323742cf9c38",
+    "type": "split",
+    "children": [
+      {
+        "id": "d068efd12ccde075",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5e5100c0e482536a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/log.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "log 的反向链接列表"
+            }
+          },
+          {
+            "id": "a90713dd3efd93a3",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/index.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "index 的出链列表"
+            }
+          },
+          {
+            "id": "a503d383466707b1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "f5f06a852dd54bf6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "5b59e9dfdf566e0d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "b8d8c2378224ff53",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-chat-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "copilot-chat-view"
+            }
+          },
+          {
+            "id": "d911bfa5f21bc587",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "WorkProjectFloder/煤医改造/日常记录/2026-03-30煤医项目投标商议会.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "脚注"
+            }
+          },
+          {
+            "id": "543839111f8024fd",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "3b708e9824eba0fb",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "be22a28449b09f35",
+            "type": "leaf",
+            "state": {
+              "type": "side-panel-control-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "side-panel-control-view"
+            }
+          },
+          {
+            "id": "c26c25e8743ef51d",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "6ec6cffaaa6bd343",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "todo"
+            }
+          },
+          {
+            "id": "81110b987247b61b",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          },
+          {
+            "id": "ae324a98f6e0f116",
+            "type": "leaf",
+            "state": {
+              "type": "todo",
+              "state": {},
+              "icon": "checkmark",
+              "title": "Todo List"
+            }
+          }
+        ],
+        "currentTab": 13
+      }
+    ],
+    "direction": "horizontal",
+    "width": 425.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "audio-recorder:开始/结束录音": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "workspaces:管理工作区布局": false,
+      "copilot:Open Copilot Chat": false,
+      "obsidian-markdown-formatting-assistant-plugin:Open Markdown Formatting Assistant": false,
+      "obsidian-kanban:Create new board": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "f7f30a2e70baeafb",
+  "lastOpenFiles": [
+    "README.md",
+    "RULES.md",
+    "wiki/index.md",
+    "wiki/log.md",
+    "Templater/自动时间戳模板.md",
+    "Karpathy_wiki.md",
+    "附件/Karpathy_wiki-1777619539621.webp",
+    "附件/Karpathy_wiki-1777619424626.webp",
+    "附件/Karpathy_wiki-1777619398389.webp",
+    "附件/Karpathy_wiki-1777619354056.webp",
+    "附件/Karpathy_wiki-1777619243656.webp",
+    "附件",
+    "Raw/files/新能源时代-AI.md",
+    "provisional_document/使用方法.md",
+    "Data_Base/Horizontal_data",
+    "Data_Base/Cross_sectional_data",
+    "provisional_document",
+    "SKILL.md",
+    "Data_Base/Knowlage_Base/10-资料文件/结构-结构设计及施工相关要求.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/智能化弱电专业深化设计功能说明.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/各科室意见（平面修改时）/病房.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/各科室意见（平面修改时）/放射科.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/各科室意见（平面修改时）/功检科.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/各科室意见（竣工交接）/手术室.md",
+    "Data_Base/Work_Project/唐山二院新建骨科大楼/各科室意见（竣工交接）/中心供应室.md",
+    "provisional_document/简要说明.md",
+    "provisional_document/自动时间戳模板.md",
+    "provisional_document/未命名 1.md",
+    "自动时间戳模板.md",
+    "Templater/未命名.md",
+    "Templater/自动时间戳模板 1.md",
+    "Data_Base/Knowlage_Base/10-资料文件/测绘测量-测量测绘相关要求.md",
+    "Templater",
+    "wiki/concepts/桩基.md",
+    "wiki/concepts/招投标.md",
+    "raw/files",
+    "raw/archive",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢结构-柱脚尺寸要求-1775111874969.webp",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢结构-柱脚尺寸要求-1775112961800.webp",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢结构-柱脚尺寸要求-1775111869057.webp",
+    "Data_Base/Knowlage_Base/30-项目管理/项目管理-实施/政府投资项目EPC.canvas",
+    "Data_Base/Knowlage_Base",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢结构-柱脚尺寸要求-1775113282636.webp",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢结构-柱脚尺寸要求-1775113444268.webp",
+    "Data_Base/Knowlage_Base/10-资料文件/附件/钢筋桁架楼承板手册.pdf",
+    "Data_Base/Knowlage_Base/30-项目管理/项目管理-实施/附件/建设工程竣工报告.pdf",
+    "Data_Base/Knowlage_Base/30-项目管理/项目管理-体系/项目管理.canvas",
+    "study or thinking floder/006-.canvas",
+    "study or thinking floder/001-Obsiadian.canvas",
+    "study or thinking floder/002-AI work floder.canvas",
+    "study or thinking floder/004-local-Knowledge-Base.canvas"
+  ]
+}
